@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Bookings | BusGo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="nav-brand">🚌 BusGo</div>
+  <nav>
+    <a href="dashboard.html">Search Buses</a>
+    <a href="my-bookings.html" class="active">My Bookings</a>
+    <span id="userGreeting" class="user-greeting"></span>
+    <button id="logoutBtn" class="btn-outline">Logout</button>
+  </nav>
+</header>
+
+<section class="bookings-section">
+  <h1>My Bookings</h1>
+  <div id="bookingsList" class="bookings-list"></div>
+  <p id="noBookings" class="muted hidden">You have no bookings yet. <a href="dashboard.html">Book a bus now</a>.</p>
+</section>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="js/data.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/mybookings.js"></script>
+</body>
+</html>
